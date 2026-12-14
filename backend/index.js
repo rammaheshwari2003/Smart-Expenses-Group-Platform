@@ -14,7 +14,7 @@ mongooseConnect();
 
 app.use("/api/auth", authRoutes);
 app.use("/api/groups", groupRoutes);
-app.use("/api/expenses", expenseRoutes);
+app.use("/api/expenses", expenseRoutes); 
 
 app.get("/api/health", (req, res) => {
   res.status(200).json({
