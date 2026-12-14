@@ -18,7 +18,7 @@ const AddExpense = () => {
   useEffect(() => {
     const fetchGroup = async () => {
       try {
-        const response = await api.get("/groups/get-group");
+        const response = await api.get(`/groups/get-group/${id}`);
 
         const group = response.data.data;
 
