@@ -155,3 +155,28 @@ http://localhost:5000/api
 - Never upload `.env` files or secret credentials to GitHub.
 - The backend uses JWT authentication for protected APIs.
 
+## Screenshots
+
+### Login Page
+![Login](./screenshots/login.png)
+
+### Register Page
+![Register](./screenshots/register.png)
+
+### Dashboard
+![Dashboard](./screenshots/dashboard.png)
+
+### Create Group
+![Create/Join](./screenshots/create-groups.png)
+
+### Groups
+![Groups](./screenshots/my-groups.png)
+
+### Group Details
+![Group Details](./screenshots/group-details.png)
+
+### Add Expense
+![Add Expense](./screenshots/add-expense.png)
+
+### Group Expenses
+![Expenses](./screenshots/expenses.png)
