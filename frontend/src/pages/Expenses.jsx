@@ -30,7 +30,7 @@ const Expenses = ({groupId}) => {
 
        fetchExpenses();
        fetchTotal();
-    }, [groupId, expenses]);
+    }, [groupId]);
 
       const handleDelete = async (id) => {
       try {
