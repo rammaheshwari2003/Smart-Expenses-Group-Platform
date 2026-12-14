@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "https://smart-expenses-group-platform.onrender.com",
+    baseURL: "https://smart-expenses-group-platform.onrender.com/api",
     headers: {
         "Content-Type": "application/json",
     },
