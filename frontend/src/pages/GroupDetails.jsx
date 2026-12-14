@@ -47,7 +47,7 @@ const GroupDetails = () => {
           ← Back to Groups
         </Link>
 
-        <div className="bg-white p-6 rounded-xl shadow-sm mt-5">
+        <div className="bg-white p-6 rounded-xl shadow-sm mt-5 break-words">
           <h1 className="text-2xl font-bold">{group.groupName}</h1>
 
           <p className="text-gray-500 mt-2">
